@@ -1,12 +1,5 @@
 # Microfrontends
 
-1. [Микрофронтенды](#Микрофронтенды)
-2. [Интеграция](#Интеграция)
-3. [Микрофронтенды в Webpack](#Микрофронтенды-в-Webpack)
-    1. [ModuleFederationPlugin setup](#ModuleFederationPlugin-setup)
-    2. [ModuleFederationPlugin module sharing](#ModuleFederationPlugin-module-sharing)
-
-
 ## Микрофронтенды
 
 ![image](https://github.com/chagins/microfrontends/assets/46863533/286a735c-b870-4499-9f91-2fca932d7963)

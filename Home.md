@@ -61,3 +61,16 @@
 
 ![image](https://github.com/chagins/microfrontends/assets/46863533/7baf2e52-550e-422b-bf43-ca56923ebc7c)
 
+#### Singleton
+
+В некоторых случаях требуется обеспечить единственный экземпляр библиотеки (например react).
+Чтобы реализовать такую задачу нужно использовать object синтаксис записи shared раздела с указанием св-ва `singleton`.
+![image](https://github.com/chagins/microfrontends/assets/46863533/bbd6baaa-e7b2-45d5-a244-69fd55825617)
+
+Если другое приложение будет предоставлять такую-же библиотеку несовместимой версии, будет загружена только одна singleton версия. В контейнере можно будет увидеть ошибку:
+
+![image](https://github.com/chagins/microfrontends/assets/46863533/cfb7244e-95bb-4eff-954b-0f607331d5b4)
+
+network: 
+![image](https://github.com/chagins/microfrontends/assets/46863533/7d6888db-87da-4d75-9b9f-41b9275d604e)
+

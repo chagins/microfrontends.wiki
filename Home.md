@@ -74,7 +74,7 @@
 network: 
 ![image](https://github.com/chagins/microfrontends/assets/46863533/7d6888db-87da-4d75-9b9f-41b9275d604e)
 
-#### MFA APP execution context
+### MFA APP execution context
 
 В описанном на скрине варианте каждое приложение запускается в своем корневом div элементе. 
 В процессе разработки каждое MFA содержит свой index.html файл.

@@ -3,10 +3,8 @@
 1. [Микрофронтенды](#Микрофронтенды)
 2. [Интеграция](#Интеграция)
 3. [Микрофронтенды в Webpack](#Микрофронтенды-в-Webpack)
-
-    3.1. [ModuleFederationPlugin setup](#ModuleFederationPlugin-setup)
-
-    3.2. [ModuleFederationPlugin module sharing](#ModuleFederationPlugin-module-sharing)
+    1. [ModuleFederationPlugin setup](#ModuleFederationPlugin-setup)
+    2. [ModuleFederationPlugin module sharing](#ModuleFederationPlugin-module-sharing)
 
 
 ## Микрофронтенды

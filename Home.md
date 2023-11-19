@@ -1,0 +1,53 @@
+# Microfrontends
+
+1. [Микрофронтенды](#Микрофронтенды)
+2. [Интеграция](#Интеграция)
+3. [Микрофронтенды в Webpack](#Микрофронтенды-в-Webpack)
+
+    3.1. [ModuleFederationPlugin setup](#ModuleFederationPlugin-setup)
+
+    3.2. [ModuleFederationPlugin module sharing](#ModuleFederationPlugin-module-sharing)
+
+
+## Микрофронтенды
+
+![image](https://github.com/chagins/microfrontends/assets/46863533/286a735c-b870-4499-9f91-2fca932d7963)
+
+![image](https://github.com/chagins/microfrontends/assets/46863533/c651570f-0be8-4d96-9d53-88f7a03f98d1)
+
+![image](https://github.com/chagins/microfrontends/assets/46863533/f763a3eb-1306-4e5a-9e74-bafe96ba1558)
+
+## Интеграция
+
+![image](https://github.com/chagins/microfrontends/assets/46863533/6e57cbf9-0582-4917-8b59-b56269c4702a)
+
+## Микрофронтенды в Webpack
+
+### ModuleFederationPlugin setup:
+
+Настройка плагина в MFA "container" и в MFA "products":
+
+- В "products" настраивается экспорт: алиас, имя файла, имя модуля и куть к нему.
+- В "container" настраивается подключение к удаленному приложению "products": алиас, имя модуля, адрес и имя файла. Затем подключенный модуль импортируется в код "container".
+
+![image](https://github.com/chagins/microfrontends/assets/46863533/4537bc8a-b384-4552-940f-ffccf03db79a)
+
+В тех случаях когда подключаемые MFA приложения используют одни и те-же библиотеки, можно избежать повторной загрузки файлов для каждого экземпляра.
+
+![image](https://github.com/chagins/microfrontends/assets/46863533/269a092a-cbdc-4e95-a1d8-ee769f50fefe)
+
+Приложение "container" может определить, что требуется одна и таже библиотека и выполнить загрузку только одной копии.
+
+![image](https://github.com/chagins/microfrontends/assets/46863533/acfb3b2f-c0fd-43f9-aa4f-21f608c1af92)
+
+До настройки шэринга в devtools: network видно, что с адресов двух приложений ("cart" и "products") происходит загрузка библиотеки "faker".
+
+![image](https://github.com/chagins/microfrontends/assets/46863533/d3712a56-d9c8-4db7-8553-cb5a4d84c0c0)
+
+Включение shared модулей.
+
+![image](https://github.com/chagins/microfrontends/assets/46863533/53cc9a3b-8af5-4cae-9ecb-ba2c4ce70550)
+
+После настройки шэринга загружается только один экземпляр библиотеки
+
+![image](https://github.com/chagins/microfrontends/assets/46863533/9b455ce4-1628-4847-b19f-b321ac190c77)

@@ -54,3 +54,10 @@
 ![image](https://github.com/chagins/microfrontends/assets/46863533/895b6c8c-fb12-47a6-9b8e-1879c720f65a)
 ![image](https://github.com/chagins/microfrontends/assets/46863533/310d3f5a-279a-4b79-b755-da0b486d8857)
 
+#### Совместимость версий шэринг библиотек
+
+Совместимость библиотек работает по принципу версионности NPM (https://docs.npmjs.com/about-semantic-versioning).
+Т.е. если например указать в package.json MFA#1 deps `"moment": "^1.7.2"`, то это будет означать, что MFA#2 поставляющееся с библиотекой `moment` другой минорной версии исключит повторную загрузку. Будет загружена одна копия библиотеки.
+
+![image](https://github.com/chagins/microfrontends/assets/46863533/7baf2e52-550e-422b-bf43-ca56923ebc7c)
+

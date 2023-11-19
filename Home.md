@@ -74,3 +74,12 @@
 network: 
 ![image](https://github.com/chagins/microfrontends/assets/46863533/7d6888db-87da-4d75-9b9f-41b9275d604e)
 
+#### MFA APP execution context
+
+В описанном на скрине варианте каждое приложение запускается в своем корневом div элементе. 
+В процессе разработки каждое приложение содержит свой index.html файл.
+Но в production режиме, приложение - контейнер загружает код javascript других MFA приложений с предоставлением необходимых div root элементов в одном index.html для всех.
+
+![image](https://github.com/chagins/microfrontends/assets/46863533/55db25a8-478a-494f-b745-94face51a0c9)
+
+Здесь есть проблема с тем, что команда разработки одного из MFA приложения, например "products" не может гарантировать, что в MFA "container" будет необходимый `div` с нужным `id`.

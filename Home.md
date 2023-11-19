@@ -21,7 +21,7 @@
 
 ## Микрофронтенды в Webpack
 
-### ModuleFederationPlugin setup:
+### ModuleFederationPlugin setup
 
 Настройка плагина в MFA "container" и в MFA "products":
 
@@ -29,6 +29,8 @@
 - В "container" настраивается подключение к удаленному приложению "products": алиас, имя модуля, адрес и имя файла. Затем подключенный модуль импортируется в код "container".
 
 ![image](https://github.com/chagins/microfrontends/assets/46863533/4537bc8a-b384-4552-940f-ffccf03db79a)
+
+### ModuleFederationPlugin module sharing
 
 В тех случаях когда подключаемые MFA приложения используют одни и те-же библиотеки, можно избежать повторной загрузки файлов для каждого экземпляра.
 
